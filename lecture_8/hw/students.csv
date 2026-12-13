@@ -1,0 +1,1001 @@
+﻿name,age,city,gender,race/ethnicity,parental level of education,lunch,test preparation course,math score,reading score,writing score
+ეკატერინე,16,Tbilisi,female,group B,bachelor's degree,standard,none,72,72,74
+სოფიო,15,Gori,female,group C,some college,standard,completed,69,90,88
+მარიამი,19,Batumi,female,group B,master's degree,standard,none,90,95,93
+ილია,18,Borjomi,male,group A,associate's degree,free/reduced,none,47,57,44
+ლუკა,18,Poti,male,group C,some college,standard,none,76,78,75
+ლანა,17,Gori,female,group B,associate's degree,standard,none,71,83,78
+ელენე,16,Batumi,female,group B,some college,standard,completed,88,95,92
+ლუკა,16,Samtredia,male,group B,some college,free/reduced,none,40,43,39
+სანდრო,21,Senaki,male,group D,high school,free/reduced,completed,64,64,67
+ბარბარე,15,Samtredia,female,group B,high school,free/reduced,none,38,60,50
+სანდრო,15,Tbilisi,male,group C,associate's degree,standard,none,58,54,52
+გიორგი,16,Poti,male,group D,associate's degree,standard,none,40,52,43
+ნატა,18,Akhaltsikhe,female,group B,high school,standard,none,65,81,73
+ბექა,18,Akhaltsikhe,male,group A,some college,standard,completed,78,72,70
+ელენე,15,Zugdidi,female,group A,master's degree,standard,none,50,53,58
+ქეთი,18,Zugdidi,female,group C,some high school,standard,none,69,75,78
+მათე,21,Samtredia,male,group C,high school,standard,none,88,89,86
+თეა,18,Tbilisi,female,group B,some high school,free/reduced,none,18,32,28
+ალექსანდრე,22,Kutaisi,male,group C,master's degree,free/reduced,completed,46,42,46
+ანასტასია,19,Kutaisi,female,group C,associate's degree,free/reduced,none,54,58,61
+ლუკა,15,Zugdidi,male,group D,high school,standard,none,66,69,63
+ნატა,17,Akhaltsikhe,female,group B,some college,free/reduced,completed,65,75,70
+ნიკა,21,Zugdidi,male,group D,some college,standard,none,44,54,53
+მაკა,20,Kobuleti,female,group C,some high school,standard,none,69,73,73
+ვახტანგი,19,Rustavi,male,group D,bachelor's degree,free/reduced,completed,74,71,80
+ნიკა,17,Kutaisi,male,group A,master's degree,free/reduced,none,73,74,72
+ალექსანდრე,18,Tbilisi,male,group B,some college,standard,none,69,54,55
+მაკა,20,Senaki,female,group C,bachelor's degree,standard,none,67,69,75
+ილია,16,Poti,male,group C,high school,standard,none,70,70,65
+ბარბარე,16,Borjomi,female,group D,master's degree,standard,none,62,70,75
+თამარი,21,Batumi,female,group D,some college,standard,none,69,74,74
+თეა,16,Senaki,female,group B,some college,standard,none,63,65,61
+ბარბარე,20,Ozurgeti,female,group E,master's degree,free/reduced,none,56,72,65
+ბექა,20,Poti,male,group D,some college,standard,none,40,42,38
+სანდრო,19,Batumi,male,group E,some college,standard,none,97,87,82
+თორნიკე,15,Tbilisi,male,group E,associate's degree,standard,completed,81,81,79
+თამარი,22,Zugdidi,female,group D,associate's degree,standard,none,74,81,83
+ლიზი,16,Kobuleti,female,group D,some high school,free/reduced,none,50,64,59
+ნატა,21,Telavi,female,group D,associate's degree,free/reduced,completed,75,90,88
+ვახტანგი,16,Batumi,male,group B,associate's degree,free/reduced,none,57,56,57
+სანდრო,19,Senaki,male,group C,associate's degree,free/reduced,none,55,61,54
+სალომე,20,Tbilisi,female,group C,associate's degree,standard,none,58,73,68
+ეკატერინე,18,Batumi,female,group B,associate's degree,standard,none,53,58,65
+ირაკლი,16,Marneuli,male,group B,some college,free/reduced,completed,59,65,66
+ქეთი,15,Kutaisi,female,group E,associate's degree,free/reduced,none,50,56,54
+ილია,18,Kutaisi,male,group B,associate's degree,standard,none,65,54,57
+თინათინი,19,Borjomi,female,group A,associate's degree,standard,completed,55,65,62
+თინათინი,16,Senaki,female,group C,high school,standard,none,66,71,76
+ქეთი,18,Tbilisi,female,group D,associate's degree,free/reduced,completed,57,74,76
+ილია,16,Gori,male,group C,high school,standard,completed,82,84,82
+ლუკა,21,Senaki,male,group E,some college,standard,none,53,55,48
+ირაკლი,19,Poti,male,group E,associate's degree,free/reduced,completed,77,69,68
+დავით,22,Ozurgeti,male,group C,some college,standard,none,53,44,42
+ალექსანდრე,20,Telavi,male,group D,high school,standard,none,88,78,75
+ლიზი,17,Gori,female,group C,some high school,free/reduced,completed,71,84,87
+თეა,20,Telavi,female,group C,high school,free/reduced,none,33,41,43
+ეკატერინე,20,Samtredia,female,group E,associate's degree,standard,completed,82,85,86
+ბექა,18,Tbilisi,male,group D,associate's degree,standard,none,52,55,49
+ანდრია,19,Borjomi,male,group D,some college,standard,completed,58,59,58
+ნინო,16,Gori,female,group C,some high school,free/reduced,none,0,17,10
+გაბრიელი,17,Zugdidi,male,group E,bachelor's degree,free/reduced,completed,79,74,72
+დავით,18,Akhaltsikhe,male,group A,some high school,free/reduced,none,39,39,34
+გიორგი,17,Borjomi,male,group A,associate's degree,free/reduced,none,62,61,55
+მარიამი,22,Telavi,female,group C,associate's degree,standard,none,69,80,71
+ლიზი,21,Rustavi,female,group D,some high school,standard,none,59,58,59
+დემეტრე,19,Samtredia,male,group B,some high school,standard,none,67,64,61
+გიგა,18,Ozurgeti,male,group D,some high school,free/reduced,none,45,37,37
+თეა,20,Marneuli,female,group C,some college,standard,none,60,72,74
+გიგა,15,Akhaltsikhe,male,group B,associate's degree,free/reduced,none,61,58,56
+ნინი,18,Ozurgeti,female,group C,associate's degree,standard,none,39,64,57
+ლანა,15,Borjomi,female,group D,some college,free/reduced,completed,58,63,73
+ვახტანგი,20,Zugdidi,male,group D,some college,standard,completed,63,55,63
+ნატა,21,Tbilisi,female,group A,associate's degree,free/reduced,none,41,51,48
+გურამი,19,Poti,male,group C,some high school,free/reduced,none,61,57,56
+გაბრიელი,16,Senaki,male,group C,some high school,standard,none,49,49,41
+საბა,18,Borjomi,male,group B,associate's degree,free/reduced,none,44,41,38
+მათე,20,Marneuli,male,group E,some high school,standard,none,30,26,22
+ვახტანგი,18,Akhaltsikhe,male,group A,bachelor's degree,standard,completed,80,78,81
+ნატა,22,Poti,female,group D,some high school,standard,completed,61,74,72
+მაკა,21,Marneuli,female,group E,master's degree,standard,none,62,68,68
+ნატა,22,Akhaltsikhe,female,group B,associate's degree,standard,none,47,49,50
+საბა,17,Marneuli,male,group B,high school,free/reduced,none,49,45,45
+გიგა,19,Borjomi,male,group A,some college,free/reduced,completed,50,47,54
+ზურაბი,17,Marneuli,male,group E,associate's degree,standard,none,72,64,63
+გიორგი,18,Ozurgeti,male,group D,high school,free/reduced,none,42,39,34
+ნატა,19,Senaki,female,group C,some college,standard,none,73,80,82
+ანასტასია,21,Samtredia,female,group C,some college,free/reduced,none,76,83,88
+მართა,21,Telavi,female,group D,associate's degree,standard,none,71,71,74
+ანასტასია,20,Akhaltsikhe,female,group A,some college,standard,none,58,70,67
+ლიზი,18,Marneuli,female,group D,some high school,standard,none,73,86,82
+თაკო,17,Poti,female,group C,bachelor's degree,standard,none,65,72,74
+დავით,22,Zugdidi,male,group C,high school,free/reduced,none,27,34,36
+დემეტრე,16,Akhaltsikhe,male,group C,high school,standard,none,71,79,71
+ანდრია,15,Tbilisi,male,group C,associate's degree,free/reduced,completed,43,45,50
+ნინო,16,Samtredia,female,group B,some college,standard,none,79,86,92
+მათე,17,Borjomi,male,group C,associate's degree,free/reduced,completed,78,81,82
+ირაკლი,17,Marneuli,male,group B,some high school,standard,completed,65,66,62
+ქეთი,21,Kutaisi,female,group E,some college,standard,completed,63,72,70
+მართა,16,Kobuleti,female,group D,some college,free/reduced,none,58,67,62
+ბარბარე,21,Samtredia,female,group D,bachelor's degree,standard,none,65,67,62
+სანდრო,21,Batumi,male,group B,some college,standard,none,79,67,67
+გიგა,22,Senaki,male,group D,bachelor's degree,standard,completed,68,74,74
+ნატა,19,Telavi,female,group D,associate's degree,standard,none,85,91,89
+ბექა,15,Marneuli,male,group B,high school,standard,completed,60,44,47
+სანდრო,16,Gori,male,group C,some college,standard,completed,98,86,90
+ანა,19,Kutaisi,female,group C,some college,standard,none,58,67,72
+ნინო,20,Zugdidi,female,group D,master's degree,standard,none,87,100,100
+ანდრია,16,Zugdidi,male,group E,associate's degree,standard,completed,66,63,64
+თაკო,19,Akhaltsikhe,female,group B,associate's degree,free/reduced,none,52,76,70
+თაკო,21,Poti,female,group B,some high school,standard,none,70,64,72
+სალომე,17,Senaki,female,group D,associate's degree,free/reduced,completed,77,89,98
+ზურაბი,22,Batumi,male,group C,high school,standard,none,62,55,49
+გიგა,15,Kobuleti,male,group A,associate's degree,standard,none,54,53,47
+ბარბარე,19,Telavi,female,group D,some college,standard,none,51,58,54
+მართა,17,Poti,female,group E,bachelor's degree,standard,completed,99,100,100
+ზურაბი,16,Ozurgeti,male,group C,high school,standard,none,84,77,74
+ბარბარე,19,Borjomi,female,group B,bachelor's degree,free/reduced,none,75,85,82
+ქეთი,18,Zugdidi,female,group D,bachelor's degree,standard,none,78,82,79
+ანა,17,Tbilisi,female,group D,some high school,standard,none,51,63,61
+ელენე,20,Rustavi,female,group C,some college,standard,none,55,69,65
+თეა,17,Ozurgeti,female,group C,bachelor's degree,standard,completed,79,92,89
+გიგა,15,Batumi,male,group B,associate's degree,standard,completed,91,89,92
+მართა,20,Samtredia,female,group C,some college,standard,completed,88,93,93
+ლევანი,22,Marneuli,male,group D,high school,free/reduced,none,63,57,56
+გიორგი,15,Zugdidi,male,group E,some college,standard,none,83,80,73
+ელენე,16,Tbilisi,female,group B,high school,standard,none,87,95,86
+თორნიკე,20,Senaki,male,group B,some high school,standard,none,72,68,67
+გიორგი,19,Zugdidi,male,group D,some college,standard,completed,65,77,74
+გიორგი,18,Rustavi,male,group D,master's degree,standard,none,82,82,74
+თინათინი,15,Poti,female,group A,bachelor's degree,standard,none,51,49,51
+ლუკა,18,Akhaltsikhe,male,group D,master's degree,standard,none,89,84,82
+დემეტრე,16,Akhaltsikhe,male,group C,some high school,free/reduced,completed,53,37,40
+ილია,16,Kobuleti,male,group E,some college,free/reduced,completed,87,74,70
+თამარი,22,Samtredia,female,group C,some college,standard,completed,75,81,84
+მათე,16,Senaki,male,group D,bachelor's degree,free/reduced,completed,74,79,75
+ალექსანდრე,17,Tbilisi,male,group C,bachelor's degree,standard,none,58,55,48
+გიგა,17,Marneuli,male,group B,some high school,standard,completed,51,54,41
+დავით,22,Gori,male,group E,high school,standard,none,70,55,56
+ბარბარე,17,Telavi,female,group C,associate's degree,standard,none,59,66,67
+ლუკა,19,Borjomi,male,group D,some college,standard,completed,71,61,69
+თამარი,21,Marneuli,female,group D,some high school,standard,none,76,72,71
+ნატა,18,Kobuleti,female,group C,some college,free/reduced,none,59,62,64
+ეკატერინე,18,Rustavi,female,group E,some college,free/reduced,completed,42,55,54
+დემეტრე,19,Akhaltsikhe,male,group A,high school,standard,none,57,43,47
+ილია,21,Telavi,male,group D,some college,standard,none,88,73,78
+სალომე,20,Kutaisi,female,group C,some college,free/reduced,none,22,39,33
+ბექა,22,Kutaisi,male,group B,some high school,standard,none,88,84,75
+მათე,22,Akhaltsikhe,male,group C,associate's degree,free/reduced,none,73,68,66
+თამარი,16,Telavi,female,group D,bachelor's degree,standard,completed,68,75,81
+ნიკა,18,Poti,male,group E,associate's degree,free/reduced,completed,100,100,93
+მათე,18,Borjomi,male,group A,some high school,standard,completed,62,67,69
+გიგა,16,Telavi,male,group A,bachelor's degree,standard,none,77,67,68
+მარიამი,20,Tbilisi,female,group B,associate's degree,standard,completed,59,70,66
+ალექსანდრე,15,Tbilisi,male,group D,bachelor's degree,standard,none,54,49,47
+ბექა,18,Kutaisi,male,group D,some high school,standard,none,62,67,61
+ქეთი,18,Telavi,female,group C,some college,standard,completed,70,89,88
+ბარბარე,15,Rustavi,female,group E,high school,free/reduced,completed,66,74,78
+ვახტანგი,16,Tbilisi,male,group B,some college,free/reduced,none,60,60,60
+თეა,15,Gori,female,group B,associate's degree,standard,completed,61,86,87
+ანდრია,18,Borjomi,male,group D,associate's degree,free/reduced,none,66,62,64
+დემეტრე,16,Zugdidi,male,group B,associate's degree,free/reduced,completed,82,78,74
+მარიამი,15,Marneuli,female,group E,some college,free/reduced,completed,75,88,85
+ალექსანდრე,20,Gori,male,group B,master's degree,free/reduced,none,49,53,52
+ილია,16,Poti,male,group C,high school,standard,none,52,53,49
+სოფიო,18,Marneuli,female,group E,master's degree,standard,none,81,92,91
+ეკატერინე,19,Poti,female,group C,bachelor's degree,standard,completed,96,100,100
+დემეტრე,22,Tbilisi,male,group C,high school,free/reduced,completed,53,51,51
+მაკა,18,Batumi,female,group B,master's degree,free/reduced,completed,58,76,78
+თინათინი,17,Ozurgeti,female,group B,high school,standard,completed,68,83,78
+ანა,22,Batumi,female,group C,some college,free/reduced,completed,67,75,70
+ნიკა,18,Akhaltsikhe,male,group A,high school,standard,completed,72,73,74
+ბექა,22,Zugdidi,male,group E,some high school,standard,none,94,88,78
+ნინი,21,Kobuleti,female,group D,some college,standard,none,79,86,81
+ნინი,18,Batumi,female,group C,associate's degree,standard,none,63,67,70
+მაკა,16,Batumi,female,group C,bachelor's degree,free/reduced,completed,43,51,54
+თინათინი,16,Poti,female,group C,master's degree,standard,completed,81,91,87
+სალომე,21,Senaki,female,group B,high school,free/reduced,completed,46,54,58
+ბარბარე,20,Tbilisi,female,group C,associate's degree,standard,completed,71,77,77
+მარიამი,21,Borjomi,female,group B,master's degree,free/reduced,completed,52,70,62
+თინათინი,21,Akhaltsikhe,female,group D,some high school,standard,completed,97,100,100
+გიგა,22,Poti,male,group C,master's degree,free/reduced,completed,62,68,75
+მაკა,15,Batumi,female,group C,some college,free/reduced,none,46,64,66
+სოფიო,16,Akhaltsikhe,female,group E,high school,standard,none,50,50,47
+ლიზი,15,Kobuleti,female,group D,associate's degree,standard,none,65,69,70
+გიგა,21,Marneuli,male,group C,some high school,free/reduced,completed,45,52,49
+ანდრია,20,Poti,male,group C,associate's degree,free/reduced,completed,65,67,65
+მათე,16,Tbilisi,male,group E,high school,standard,none,80,76,65
+გიგა,18,Zugdidi,male,group D,some high school,standard,completed,62,66,68
+გიგა,18,Gori,male,group B,some high school,free/reduced,none,48,52,45
+თამარი,18,Telavi,female,group C,bachelor's degree,standard,none,77,88,87
+ანასტასია,22,Tbilisi,female,group E,associate's degree,standard,none,66,65,69
+ზურაბი,17,Borjomi,male,group D,some college,standard,completed,76,83,79
+თაკო,21,Akhaltsikhe,female,group B,some high school,standard,none,62,64,66
+ლევანი,17,Zugdidi,male,group D,some college,standard,completed,77,62,62
+ნატა,19,Poti,female,group C,master's degree,standard,completed,69,84,85
+ალექსანდრე,22,Zugdidi,male,group D,associate's degree,standard,none,61,55,52
+ლევანი,18,Tbilisi,male,group C,some high school,free/reduced,completed,59,69,65
+ალექსანდრე,16,Marneuli,male,group E,high school,free/reduced,none,55,56,51
+ქეთი,22,Marneuli,female,group B,some college,free/reduced,none,45,53,55
+ქეთი,16,Kutaisi,female,group B,bachelor's degree,free/reduced,none,78,79,76
+სოფიო,15,Senaki,female,group C,associate's degree,standard,completed,67,84,86
+ანა,15,Poti,female,group D,some college,free/reduced,none,65,81,77
+ანდრია,16,Batumi,male,group C,associate's degree,standard,none,69,77,69
+სოფიო,18,Kobuleti,female,group B,associate's degree,standard,none,57,69,68
+ბექა,17,Samtredia,male,group C,some college,standard,none,59,41,42
+ლევანი,21,Marneuli,male,group D,some high school,standard,completed,74,71,78
+საბა,22,Kutaisi,male,group E,bachelor's degree,standard,none,82,62,62
+ბექა,22,Zugdidi,male,group E,high school,standard,completed,81,80,76
+სალომე,18,Marneuli,female,group B,some college,free/reduced,none,74,81,76
+ბარბარე,21,Rustavi,female,group B,some college,free/reduced,none,58,61,66
+დავით,15,Kobuleti,male,group D,some high school,free/reduced,completed,80,79,79
+დავით,17,Batumi,male,group C,some college,free/reduced,none,35,28,27
+ლანა,21,Samtredia,female,group C,high school,free/reduced,none,42,62,60
+მათე,15,Senaki,male,group C,associate's degree,free/reduced,completed,60,51,56
+ლუკა,21,Marneuli,male,group E,high school,standard,completed,87,91,81
+ლუკა,19,Tbilisi,male,group B,some high school,standard,completed,84,83,75
+თინათინი,22,Borjomi,female,group E,associate's degree,free/reduced,completed,83,86,88
+მარიამი,19,Akhaltsikhe,female,group C,high school,free/reduced,none,34,42,39
+ლევანი,21,Poti,male,group B,high school,free/reduced,none,66,77,70
+ბექა,22,Akhaltsikhe,male,group B,some high school,standard,completed,61,56,56
+თამარი,17,Gori,female,group D,high school,standard,completed,56,68,74
+დავით,18,Kutaisi,male,group B,associate's degree,standard,none,87,85,73
+სალომე,19,Senaki,female,group C,some high school,free/reduced,none,55,65,62
+გიორგი,18,Marneuli,male,group D,some high school,standard,none,86,80,75
+ანასტასია,15,Borjomi,female,group B,associate's degree,standard,completed,52,66,73
+ლიზი,15,Senaki,female,group E,master's degree,free/reduced,none,45,56,54
+ლიზი,20,Gori,female,group C,some college,standard,none,72,72,71
+ბექა,15,Borjomi,male,group D,high school,standard,none,57,50,54
+გიგა,15,Samtredia,male,group A,some high school,free/reduced,none,68,72,64
+თაკო,22,Poti,female,group C,some college,standard,completed,88,95,94
+ბექა,17,Zugdidi,male,group D,some college,standard,none,76,64,66
+ლუკა,15,Kutaisi,male,group C,associate's degree,standard,none,46,43,42
+მაკა,16,Akhaltsikhe,female,group B,bachelor's degree,standard,none,67,86,83
+გიორგი,17,Zugdidi,male,group E,some high school,standard,none,92,87,78
+გურამი,16,Akhaltsikhe,male,group C,bachelor's degree,standard,completed,83,82,84
+გიორგი,16,Batumi,male,group D,associate's degree,standard,none,80,75,77
+ილია,18,Marneuli,male,group D,bachelor's degree,free/reduced,none,63,66,67
+მართა,21,Kutaisi,female,group D,some high school,standard,completed,64,60,74
+ანდრია,16,Borjomi,male,group B,some college,standard,none,54,52,51
+დემეტრე,18,Ozurgeti,male,group C,associate's degree,standard,none,84,80,80
+გურამი,15,Poti,male,group D,high school,free/reduced,completed,73,68,66
+მართა,16,Poti,female,group E,bachelor's degree,standard,none,80,83,83
+თინათინი,21,Tbilisi,female,group D,high school,standard,none,56,52,55
+ირაკლი,20,Kobuleti,male,group E,some college,standard,none,59,51,43
+ლუკა,19,Kutaisi,male,group D,some high school,standard,none,75,74,69
+ლევანი,18,Telavi,male,group C,associate's degree,standard,none,85,76,71
+დემეტრე,20,Marneuli,male,group E,associate's degree,standard,none,89,76,74
+ქეთი,18,Tbilisi,female,group B,high school,standard,completed,58,70,68
+ანა,19,Zugdidi,female,group B,high school,standard,none,65,64,62
+ანდრია,21,Telavi,male,group C,high school,standard,none,68,60,53
+ზურაბი,17,Samtredia,male,group A,some high school,standard,completed,47,49,49
+სალომე,19,Kobuleti,female,group D,some college,free/reduced,none,71,83,83
+ეკატერინე,22,Kobuleti,female,group B,some high school,standard,completed,60,70,70
+დავით,20,Kobuleti,male,group D,master's degree,standard,none,80,80,72
+საბა,16,Kobuleti,male,group D,high school,standard,none,54,52,52
+ლანა,15,Marneuli,female,group E,some college,standard,none,62,73,70
+თეა,22,Telavi,female,group C,associate's degree,free/reduced,none,64,73,68
+გურამი,16,Gori,male,group C,associate's degree,standard,completed,78,77,77
+მაკა,16,Poti,female,group B,some college,standard,none,70,75,78
+ლიზი,18,Borjomi,female,group C,master's degree,free/reduced,completed,65,81,81
+ნინი,19,Borjomi,female,group C,some high school,free/reduced,completed,64,79,77
+ლუკა,17,Tbilisi,male,group C,some college,standard,completed,79,79,78
+ლანა,20,Kutaisi,female,group C,some high school,free/reduced,none,44,50,51
+ლიზი,16,Akhaltsikhe,female,group E,high school,standard,none,99,93,90
+ნიკა,18,Zugdidi,male,group D,high school,standard,none,76,73,68
+ალექსანდრე,20,Samtredia,male,group D,some high school,free/reduced,none,59,42,41
+ანასტასია,19,Akhaltsikhe,female,group C,bachelor's degree,standard,none,63,75,81
+მაკა,17,Akhaltsikhe,female,group D,high school,standard,none,69,72,77
+მარიამი,22,Akhaltsikhe,female,group D,associate's degree,standard,completed,88,92,95
+თინათინი,19,Kutaisi,female,group E,some college,free/reduced,none,71,76,70
+ბექა,15,Zugdidi,male,group C,bachelor's degree,standard,none,69,63,61
+ლუკა,19,Akhaltsikhe,male,group C,some college,standard,none,58,49,42
+მარიამი,16,Batumi,female,group D,associate's degree,free/reduced,none,47,53,58
+ლანა,17,Akhaltsikhe,female,group D,some college,standard,none,65,70,71
+დავით,19,Kobuleti,male,group B,some college,standard,completed,88,85,76
+ალექსანდრე,16,Zugdidi,male,group C,bachelor's degree,standard,none,83,78,73
+ანა,16,Rustavi,female,group C,some high school,standard,completed,85,92,93
+ნინი,17,Senaki,female,group E,high school,standard,completed,59,63,75
+ლიზი,19,Ozurgeti,female,group C,some high school,free/reduced,none,65,86,80
+ლუკა,19,Zugdidi,male,group B,bachelor's degree,free/reduced,none,73,56,57
+ვახტანგი,18,Batumi,male,group D,high school,standard,none,53,52,42
+გაბრიელი,20,Gori,male,group D,high school,standard,none,45,48,46
+ნინო,18,Senaki,female,group D,bachelor's degree,free/reduced,none,73,79,84
+მარიამი,19,Akhaltsikhe,female,group D,some college,free/reduced,completed,70,78,78
+მართა,22,Rustavi,female,group B,some high school,standard,none,37,46,46
+გიორგი,19,Rustavi,male,group B,associate's degree,standard,completed,81,82,82
+სანდრო,15,Senaki,male,group E,associate's degree,standard,completed,97,82,88
+ქეთი,16,Zugdidi,female,group B,some high school,standard,none,67,89,82
+გიორგი,21,Gori,male,group B,bachelor's degree,free/reduced,none,88,75,76
+გიორგი,19,Poti,male,group E,some high school,standard,completed,77,76,77
+გიგა,15,Tbilisi,male,group C,associate's degree,standard,none,76,70,68
+გიორგი,15,Akhaltsikhe,male,group D,some high school,standard,none,86,73,70
+გაბრიელი,20,Batumi,male,group C,some high school,standard,completed,63,60,57
+ლიზი,17,Rustavi,female,group E,bachelor's degree,standard,none,65,73,75
+დემეტრე,19,Akhaltsikhe,male,group D,high school,free/reduced,completed,78,77,80
+ბექა,17,Rustavi,male,group B,associate's degree,free/reduced,none,67,62,60
+გიორგი,22,Borjomi,male,group A,some high school,standard,completed,46,41,43
+გაბრიელი,21,Senaki,male,group E,associate's degree,standard,completed,71,74,68
+დემეტრე,15,Senaki,male,group C,high school,free/reduced,completed,40,46,50
+გიორგი,16,Tbilisi,male,group D,associate's degree,free/reduced,none,90,87,75
+ლევანი,16,Rustavi,male,group A,some college,free/reduced,completed,81,78,81
+ილია,17,Gori,male,group D,some high school,free/reduced,none,56,54,52
+მართა,15,Ozurgeti,female,group C,associate's degree,standard,completed,67,84,81
+გურამი,20,Rustavi,male,group B,associate's degree,standard,none,80,76,64
+ქეთი,17,Batumi,female,group C,associate's degree,standard,completed,74,75,83
+დემეტრე,21,Ozurgeti,male,group A,some college,standard,none,69,67,69
+ალექსანდრე,17,Zugdidi,male,group E,some college,standard,completed,99,87,81
+გიორგი,15,Batumi,male,group C,some high school,standard,none,51,52,44
+ეკატერინე,19,Zugdidi,female,group B,associate's degree,free/reduced,none,53,71,67
+ნინი,20,Akhaltsikhe,female,group D,high school,free/reduced,none,49,57,52
+მაკა,15,Akhaltsikhe,female,group B,associate's degree,standard,none,73,76,80
+დავით,20,Kutaisi,male,group B,bachelor's degree,standard,none,66,60,57
+დემეტრე,18,Senaki,male,group D,bachelor's degree,standard,completed,67,61,68
+თაკო,18,Senaki,female,group C,associate's degree,free/reduced,completed,68,67,69
+თამარი,16,Borjomi,female,group C,bachelor's degree,standard,completed,59,64,75
+ილია,20,Senaki,male,group C,high school,standard,none,71,66,65
+სალომე,21,Akhaltsikhe,female,group D,master's degree,standard,completed,77,82,91
+ლუკა,17,Kutaisi,male,group C,associate's degree,standard,none,83,72,78
+საბა,18,Borjomi,male,group B,bachelor's degree,standard,none,63,71,69
+მართა,17,Senaki,female,group D,associate's degree,free/reduced,none,56,65,63
+სალომე,17,Telavi,female,group C,high school,free/reduced,completed,67,79,84
+თეა,21,Telavi,female,group E,high school,standard,none,75,86,79
+ანასტასია,15,Kobuleti,female,group C,some college,standard,none,71,81,80
+ანა,17,Poti,female,group C,some high school,free/reduced,none,43,53,53
+ნინი,20,Borjomi,female,group C,high school,free/reduced,none,41,46,43
+ანასტასია,21,Tbilisi,female,group C,some college,standard,none,82,90,94
+დემეტრე,18,Gori,male,group C,some college,standard,none,61,61,62
+ირაკლი,19,Kobuleti,male,group A,some college,free/reduced,none,28,23,19
+გაბრიელი,17,Samtredia,male,group C,associate's degree,standard,completed,82,75,77
+მარიამი,16,Samtredia,female,group B,some high school,standard,none,41,55,51
+თორნიკე,21,Ozurgeti,male,group C,high school,standard,none,71,60,61
+მათე,15,Samtredia,male,group C,associate's degree,standard,none,47,37,35
+ლუკა,22,Telavi,male,group E,associate's degree,standard,completed,62,56,53
+დემეტრე,18,Zugdidi,male,group B,associate's degree,standard,none,90,78,81
+მართა,18,Poti,female,group C,bachelor's degree,standard,none,83,93,95
+სალომე,22,Senaki,female,group B,some college,free/reduced,none,61,68,66
+ვახტანგი,20,Rustavi,male,group D,some high school,standard,completed,76,70,69
+გაბრიელი,19,Samtredia,male,group C,associate's degree,standard,none,49,51,43
+მართა,18,Akhaltsikhe,female,group B,some high school,free/reduced,none,24,38,27
+სალომე,18,Senaki,female,group D,some high school,free/reduced,completed,35,55,60
+სანდრო,15,Kutaisi,male,group C,high school,free/reduced,none,58,61,52
+თაკო,18,Ozurgeti,female,group C,high school,standard,none,61,73,63
+მაკა,21,Marneuli,female,group B,high school,standard,completed,69,76,74
+დავით,20,Tbilisi,male,group D,associate's degree,standard,completed,67,72,67
+გურამი,19,Senaki,male,group D,some college,standard,none,79,73,67
+თამარი,16,Borjomi,female,group C,high school,standard,none,72,80,75
+გურამი,19,Borjomi,male,group B,some college,standard,none,62,61,57
+მაკა,20,Ozurgeti,female,group C,bachelor's degree,standard,completed,77,94,95
+ალექსანდრე,21,Ozurgeti,male,group D,high school,free/reduced,none,75,74,66
+ალექსანდრე,20,Telavi,male,group E,associate's degree,standard,none,87,74,76
+ნინო,15,Zugdidi,female,group B,bachelor's degree,standard,none,52,65,69
+ლევანი,16,Kobuleti,male,group E,some college,standard,none,66,57,52
+თაკო,19,Ozurgeti,female,group C,some college,standard,completed,63,78,80
+ბარბარე,17,Batumi,female,group C,associate's degree,standard,none,46,58,57
+ელენე,19,Kobuleti,female,group C,some college,standard,none,59,71,70
+მაკა,15,Tbilisi,female,group B,bachelor's degree,standard,none,61,72,70
+დავით,16,Zugdidi,male,group A,associate's degree,standard,none,63,61,61
+ნინო,21,Samtredia,female,group C,some college,free/reduced,completed,42,66,69
+ლევანი,20,Telavi,male,group D,some college,free/reduced,none,59,62,61
+თაკო,20,Zugdidi,female,group D,some college,standard,none,80,90,89
+თამარი,21,Marneuli,female,group B,high school,standard,none,58,62,59
+გაბრიელი,16,Samtredia,male,group B,some high school,standard,completed,85,84,78
+თინათინი,21,Poti,female,group C,some college,standard,none,52,58,58
+ლანა,18,Zugdidi,female,group D,some high school,free/reduced,none,27,34,32
+თორნიკე,19,Zugdidi,male,group C,some college,standard,none,59,60,58
+სანდრო,15,Rustavi,male,group A,bachelor's degree,free/reduced,completed,49,58,60
+ვახტანგი,21,Borjomi,male,group C,high school,standard,completed,69,58,53
+ირაკლი,15,Telavi,male,group C,bachelor's degree,free/reduced,none,61,66,61
+ქეთი,18,Zugdidi,female,group A,some high school,free/reduced,none,44,64,58
+ლანა,20,Borjomi,female,group D,some high school,standard,none,73,84,85
+საბა,21,Borjomi,male,group E,some college,standard,none,84,77,71
+თამარი,16,Rustavi,female,group C,some college,free/reduced,completed,45,73,70
+ბექა,20,Samtredia,male,group D,some high school,standard,none,74,74,72
+ელენე,20,Kutaisi,female,group D,some college,standard,completed,82,97,96
+მართა,16,Poti,female,group D,bachelor's degree,standard,none,59,70,73
+გურამი,19,Borjomi,male,group E,associate's degree,free/reduced,none,46,43,41
+ბარბარე,19,Tbilisi,female,group D,some high school,standard,none,80,90,82
+ნინი,21,Samtredia,female,group D,master's degree,free/reduced,completed,85,95,100
+თეა,20,Poti,female,group A,some high school,standard,none,71,83,77
+გაბრიელი,21,Poti,male,group A,bachelor's degree,standard,none,66,64,62
+ნინო,19,Akhaltsikhe,female,group B,associate's degree,standard,none,80,86,83
+ირაკლი,17,Gori,male,group C,associate's degree,standard,completed,87,100,95
+დავით,18,Samtredia,male,group C,master's degree,free/reduced,none,79,81,71
+ეკატერინე,21,Senaki,female,group E,some high school,free/reduced,none,38,49,45
+თინათინი,21,Kutaisi,female,group A,some high school,free/reduced,none,38,43,43
+სალომე,17,Samtredia,female,group E,some college,standard,none,67,76,75
+მაკა,19,Akhaltsikhe,female,group E,bachelor's degree,standard,none,64,73,70
+ბარბარე,21,Poti,female,group C,associate's degree,free/reduced,none,57,78,67
+ანასტასია,15,Zugdidi,female,group D,high school,standard,none,62,64,64
+ილია,19,Batumi,male,group D,master's degree,standard,none,73,70,75
+გიორგი,19,Senaki,male,group E,some high school,free/reduced,completed,73,67,59
+სალომე,18,Gori,female,group D,some college,standard,none,77,68,77
+თორნიკე,21,Batumi,male,group E,some college,standard,none,76,67,67
+დავით,20,Senaki,male,group C,associate's degree,standard,completed,57,54,56
+თეა,22,Gori,female,group C,some high school,standard,completed,65,74,77
+მათე,22,Akhaltsikhe,male,group A,high school,free/reduced,none,48,45,41
+თამარი,22,Samtredia,female,group B,high school,free/reduced,none,50,67,63
+ანასტასია,18,Ozurgeti,female,group C,associate's degree,standard,none,85,89,95
+გიგა,22,Zugdidi,male,group B,some high school,standard,none,74,63,57
+სანდრო,17,Tbilisi,male,group D,some high school,standard,none,60,59,54
+ნინო,16,Poti,female,group C,some high school,standard,completed,59,54,67
+საბა,19,Tbilisi,male,group A,some college,standard,none,53,43,43
+ელენე,20,Ozurgeti,female,group A,some college,free/reduced,none,49,65,55
+ქეთი,16,Poti,female,group D,high school,standard,completed,88,99,100
+ლიზი,18,Gori,female,group C,high school,standard,none,54,59,62
+ნინი,19,Batumi,female,group C,some high school,standard,none,63,73,68
+ალექსანდრე,18,Telavi,male,group B,associate's degree,standard,completed,65,65,63
+მართა,18,Ozurgeti,female,group B,associate's degree,standard,none,82,80,77
+ლანა,17,Borjomi,female,group D,high school,free/reduced,completed,52,57,56
+ნიკა,15,Kobuleti,male,group D,associate's degree,standard,completed,87,84,85
+ნატა,15,Zugdidi,female,group D,master's degree,standard,completed,70,71,74
+ნიკა,18,Rustavi,male,group E,some college,standard,completed,84,83,78
+ირაკლი,22,Marneuli,male,group D,associate's degree,standard,none,71,66,60
+ნიკა,16,Telavi,male,group B,some high school,standard,completed,63,67,67
+ლანა,22,Gori,female,group C,bachelor's degree,free/reduced,completed,51,72,79
+სანდრო,21,Samtredia,male,group E,high school,standard,none,84,73,69
+ბექა,18,Telavi,male,group C,bachelor's degree,standard,completed,71,74,68
+დემეტრე,21,Ozurgeti,male,group C,associate's degree,standard,none,74,73,67
+გურამი,22,Ozurgeti,male,group D,some college,standard,none,68,59,62
+მათე,21,Zugdidi,male,group E,high school,free/reduced,completed,57,56,54
+ეკატერინე,18,Rustavi,female,group C,associate's degree,free/reduced,completed,82,93,93
+ნინი,17,Kobuleti,female,group D,high school,standard,completed,57,58,64
+თეა,15,Telavi,female,group D,master's degree,free/reduced,completed,47,58,67
+ანა,16,Akhaltsikhe,female,group A,some high school,standard,completed,59,85,80
+ზურაბი,21,Ozurgeti,male,group B,some college,free/reduced,none,41,39,34
+ლიზი,18,Senaki,female,group C,some college,free/reduced,none,62,67,62
+გიგა,17,Senaki,male,group C,bachelor's degree,standard,none,86,83,86
+ლუკა,22,Gori,male,group C,some high school,free/reduced,none,69,71,65
+სანდრო,15,Zugdidi,male,group A,some high school,free/reduced,none,65,59,53
+ირაკლი,18,Tbilisi,male,group C,some high school,free/reduced,none,68,63,54
+მათე,16,Kutaisi,male,group C,associate's degree,free/reduced,none,64,66,59
+ნინი,22,Batumi,female,group C,high school,standard,none,61,72,70
+ლევანი,17,Tbilisi,male,group C,high school,standard,none,61,56,55
+ლიზი,22,Poti,female,group A,some high school,free/reduced,none,47,59,50
+გიორგი,20,Marneuli,male,group C,some high school,standard,none,73,66,66
+ბექა,22,Telavi,male,group C,some college,free/reduced,completed,50,48,53
+გურამი,21,Kobuleti,male,group D,associate's degree,standard,none,75,68,64
+ვახტანგი,22,Kutaisi,male,group D,associate's degree,free/reduced,none,75,66,73
+ლუკა,17,Telavi,male,group C,high school,standard,none,70,56,51
+მათე,22,Akhaltsikhe,male,group D,some high school,standard,completed,89,88,82
+თეა,22,Tbilisi,female,group C,some college,standard,completed,67,81,79
+ანასტასია,19,Telavi,female,group D,high school,standard,none,78,81,80
+ელენე,18,Akhaltsikhe,female,group A,some high school,free/reduced,none,59,73,69
+თინათინი,19,Kutaisi,female,group B,associate's degree,standard,none,73,83,76
+დემეტრე,22,Zugdidi,male,group A,some high school,free/reduced,none,79,82,73
+ლიზი,18,Samtredia,female,group C,some high school,standard,completed,67,74,77
+დავით,19,Zugdidi,male,group D,some college,free/reduced,none,69,66,60
+გიგა,22,Senaki,male,group C,high school,standard,completed,86,81,80
+საბა,16,Rustavi,male,group B,high school,standard,none,47,46,42
+ზურაბი,19,Ozurgeti,male,group B,associate's degree,standard,none,81,73,72
+მარიამი,18,Samtredia,female,group C,some college,free/reduced,completed,64,85,85
+თაკო,19,Tbilisi,female,group E,some college,standard,none,100,92,97
+ნატა,20,Telavi,female,group C,associate's degree,free/reduced,none,65,77,74
+თორნიკე,20,Akhaltsikhe,male,group C,some college,free/reduced,none,65,58,49
+ლანა,16,Senaki,female,group C,associate's degree,free/reduced,none,53,61,62
+ლუკა,17,Senaki,male,group C,bachelor's degree,free/reduced,none,37,56,47
+ლანა,17,Senaki,female,group D,bachelor's degree,standard,none,79,89,89
+ნიკა,18,Ozurgeti,male,group D,associate's degree,free/reduced,none,53,54,48
+თაკო,21,Borjomi,female,group E,bachelor's degree,standard,none,100,100,100
+ზურაბი,17,Gori,male,group B,high school,standard,completed,72,65,68
+ზურაბი,18,Kobuleti,male,group C,bachelor's degree,free/reduced,none,53,58,55
+ირაკლი,16,Ozurgeti,male,group B,some college,free/reduced,none,54,54,45
+ელენე,21,Senaki,female,group E,some college,standard,none,71,70,76
+ნინი,21,Tbilisi,female,group C,some college,free/reduced,none,77,90,91
+ნიკა,20,Zugdidi,male,group A,bachelor's degree,standard,completed,75,58,62
+ლიზი,22,Kobuleti,female,group C,some college,standard,none,84,87,91
+ანასტასია,21,Poti,female,group D,associate's degree,free/reduced,none,26,31,38
+ილია,15,Rustavi,male,group A,high school,free/reduced,completed,72,67,65
+თეა,18,Kobuleti,female,group A,high school,free/reduced,completed,77,88,85
+გაბრიელი,21,Senaki,male,group C,some college,standard,none,91,74,76
+თაკო,21,Batumi,female,group C,associate's degree,standard,completed,83,85,90
+სალომე,15,Samtredia,female,group C,high school,standard,none,63,69,74
+თინათინი,21,Gori,female,group C,associate's degree,standard,completed,68,86,84
+ნატა,22,Gori,female,group D,some high school,standard,none,59,67,61
+თინათინი,15,Kutaisi,female,group B,associate's degree,standard,completed,90,90,91
+ეკატერინე,20,Poti,female,group D,bachelor's degree,standard,completed,71,76,83
+თორნიკე,19,Zugdidi,male,group E,bachelor's degree,standard,completed,76,62,66
+ვახტანგი,21,Poti,male,group D,associate's degree,standard,none,80,68,72
+მართა,21,Tbilisi,female,group D,master's degree,standard,none,55,64,70
+ლუკა,18,Ozurgeti,male,group E,associate's degree,standard,none,76,71,67
+დემეტრე,22,Tbilisi,male,group B,high school,standard,completed,73,71,68
+ნინო,18,Telavi,female,group D,associate's degree,free/reduced,none,52,59,56
+მათე,19,Marneuli,male,group C,some college,free/reduced,none,68,68,61
+ილია,21,Kutaisi,male,group A,high school,standard,none,59,52,46
+ბარბარე,22,Rustavi,female,group B,associate's degree,standard,none,49,52,54
+გიგა,15,Tbilisi,male,group C,high school,standard,none,70,74,71
+ანდრია,21,Gori,male,group D,some college,free/reduced,none,61,47,56
+ლიზი,20,Akhaltsikhe,female,group C,associate's degree,free/reduced,none,60,75,74
+ანდრია,21,Kutaisi,male,group B,some high school,standard,completed,64,53,57
+ირაკლი,17,Borjomi,male,group A,associate's degree,free/reduced,completed,79,82,82
+ელენე,22,Kobuleti,female,group A,associate's degree,free/reduced,none,65,85,76
+ბარბარე,17,Senaki,female,group C,associate's degree,standard,none,64,64,70
+მართა,15,Akhaltsikhe,female,group C,some college,standard,none,83,83,90
+თინათინი,21,Samtredia,female,group C,bachelor's degree,standard,none,81,88,90
+ნატა,15,Rustavi,female,group B,high school,standard,none,54,64,68
+საბა,16,Gori,male,group D,high school,standard,completed,68,64,66
+ნინო,21,Telavi,female,group C,some college,standard,none,54,48,52
+ელენე,17,Samtredia,female,group D,some college,free/reduced,completed,59,78,76
+ანა,22,Senaki,female,group B,some high school,standard,none,66,69,68
+დემეტრე,17,Telavi,male,group E,some college,standard,none,76,71,72
+სოფიო,15,Rustavi,female,group D,master's degree,standard,none,74,79,82
+ეკატერინე,19,Gori,female,group B,associate's degree,standard,completed,94,87,92
+გურამი,21,Akhaltsikhe,male,group C,some college,free/reduced,none,63,61,54
+ბარბარე,20,Batumi,female,group E,associate's degree,standard,completed,95,89,92
+ეკატერინე,18,Batumi,female,group D,master's degree,free/reduced,none,40,59,54
+ნინი,22,Telavi,female,group B,some high school,standard,none,82,82,80
+გიორგი,20,Ozurgeti,male,group A,high school,standard,none,68,70,66
+ირაკლი,20,Akhaltsikhe,male,group B,bachelor's degree,free/reduced,none,55,59,54
+სანდრო,21,Akhaltsikhe,male,group C,master's degree,standard,none,79,78,77
+ანა,19,Gori,female,group C,bachelor's degree,standard,none,86,92,87
+სანდრო,21,Borjomi,male,group D,some college,standard,none,76,71,73
+თორნიკე,19,Rustavi,male,group A,some high school,standard,none,64,50,43
+გურამი,16,Akhaltsikhe,male,group D,some high school,free/reduced,none,62,49,52
+ნინო,22,Senaki,female,group B,some high school,standard,completed,54,61,62
+ბარბარე,15,Batumi,female,group B,master's degree,free/reduced,completed,77,97,94
+ლანა,15,Marneuli,female,group C,some high school,standard,completed,76,87,85
+ნინო,20,Poti,female,group D,some college,standard,none,74,89,84
+თამარი,18,Poti,female,group E,some college,standard,completed,66,74,73
+ბარბარე,16,Borjomi,female,group D,some high school,standard,completed,66,78,78
+ლანა,15,Borjomi,female,group B,high school,free/reduced,completed,67,78,79
+ზურაბი,15,Telavi,male,group D,some college,standard,none,71,49,52
+ლიზი,18,Batumi,female,group C,associate's degree,standard,none,91,86,84
+დემეტრე,18,Tbilisi,male,group D,bachelor's degree,standard,none,69,58,57
+ნიკა,15,Ozurgeti,male,group C,master's degree,free/reduced,none,54,59,50
+ვახტანგი,17,Poti,male,group C,high school,standard,completed,53,52,49
+ლევანი,18,Borjomi,male,group E,some college,standard,none,68,60,59
+ილია,17,Marneuli,male,group C,some high school,free/reduced,completed,56,61,60
+ნატა,22,Poti,female,group C,high school,free/reduced,none,36,53,43
+სალომე,16,Akhaltsikhe,female,group D,bachelor's degree,free/reduced,none,29,41,47
+ანა,18,Zugdidi,female,group C,associate's degree,standard,none,62,74,70
+თაკო,22,Kutaisi,female,group C,associate's degree,standard,completed,68,67,73
+ელენე,19,Telavi,female,group C,some high school,standard,none,47,54,53
+თორნიკე,20,Kutaisi,male,group E,associate's degree,standard,completed,62,61,58
+ქეთი,17,Rustavi,female,group E,associate's degree,standard,completed,79,88,94
+ილია,16,Senaki,male,group B,high school,standard,completed,73,69,68
+მაკა,17,Rustavi,female,group C,bachelor's degree,free/reduced,completed,66,83,83
+ნიკა,19,Rustavi,male,group C,associate's degree,standard,completed,51,60,58
+სოფიო,16,Tbilisi,female,group D,high school,standard,none,51,66,62
+ვახტანგი,15,Rustavi,male,group E,bachelor's degree,standard,completed,85,66,71
+გაბრიელი,19,Senaki,male,group A,associate's degree,standard,completed,97,92,86
+ლევანი,21,Rustavi,male,group C,high school,standard,completed,75,69,68
+საბა,21,Batumi,male,group D,associate's degree,free/reduced,completed,79,82,80
+თაკო,18,Poti,female,group C,associate's degree,standard,none,81,77,79
+ელენე,16,Senaki,female,group D,associate's degree,standard,none,82,95,89
+სოფიო,18,Tbilisi,female,group D,master's degree,standard,none,64,63,66
+ილია,16,Tbilisi,male,group E,some high school,free/reduced,completed,78,83,80
+ლიზი,19,Poti,female,group A,some high school,standard,completed,92,100,97
+გიორგი,16,Marneuli,male,group C,high school,standard,completed,72,67,64
+თამარი,15,Zugdidi,female,group C,high school,free/reduced,none,62,67,64
+ლევანი,20,Akhaltsikhe,male,group C,master's degree,standard,none,79,72,69
+ზურაბი,21,Tbilisi,male,group C,some high school,free/reduced,none,79,76,65
+ნიკა,20,Tbilisi,male,group B,bachelor's degree,free/reduced,completed,87,90,88
+ქეთი,16,Senaki,female,group B,associate's degree,standard,none,40,48,50
+საბა,20,Rustavi,male,group D,some college,free/reduced,none,77,62,64
+ზურაბი,15,Kobuleti,male,group E,associate's degree,standard,none,53,45,40
+ეკატერინე,21,Senaki,female,group C,some college,free/reduced,none,32,39,33
+ანასტასია,22,Senaki,female,group C,associate's degree,standard,completed,55,72,79
+გურამი,16,Samtredia,male,group C,master's degree,free/reduced,none,61,67,66
+ეკატერინე,21,Poti,female,group B,associate's degree,free/reduced,none,53,70,70
+თორნიკე,20,Kobuleti,male,group D,some high school,standard,none,73,66,62
+ლიზი,22,Gori,female,group D,some college,standard,completed,74,75,79
+ანა,17,Senaki,female,group C,some college,standard,none,63,74,74
+გაბრიელი,21,Kutaisi,male,group C,bachelor's degree,standard,completed,96,90,92
+ანა,17,Gori,female,group D,some college,free/reduced,completed,63,80,80
+ზურაბი,19,Batumi,male,group B,bachelor's degree,free/reduced,none,48,51,46
+ილია,22,Gori,male,group B,associate's degree,standard,none,48,43,45
+ეკატერინე,22,Marneuli,female,group E,bachelor's degree,free/reduced,completed,92,100,100
+თეა,21,Marneuli,female,group D,master's degree,free/reduced,completed,61,71,78
+ლუკა,19,Samtredia,male,group B,high school,free/reduced,none,63,48,47
+დავით,20,Zugdidi,male,group D,bachelor's degree,free/reduced,none,68,68,67
+გაბრიელი,18,Rustavi,male,group B,some college,standard,completed,71,75,70
+თორნიკე,16,Akhaltsikhe,male,group A,bachelor's degree,standard,none,91,96,92
+თინათინი,19,Tbilisi,female,group C,some college,standard,none,53,62,56
+მარიამი,22,Kobuleti,female,group C,high school,free/reduced,completed,50,66,64
+ელენე,18,Zugdidi,female,group E,high school,standard,none,74,81,71
+სანდრო,22,Borjomi,male,group A,associate's degree,free/reduced,completed,40,55,53
+საბა,21,Kutaisi,male,group A,some college,standard,completed,61,51,52
+ლიზი,20,Telavi,female,group B,high school,standard,none,81,91,89
+ელენე,15,Rustavi,female,group B,some college,free/reduced,completed,48,56,58
+მართა,22,Poti,female,group D,master's degree,standard,none,53,61,68
+სოფიო,20,Rustavi,female,group D,some high school,standard,none,81,97,96
+ანასტასია,17,Akhaltsikhe,female,group E,some high school,standard,none,77,79,80
+მართა,22,Marneuli,female,group D,bachelor's degree,free/reduced,none,63,73,78
+ნატა,18,Senaki,female,group D,associate's degree,standard,completed,73,75,80
+ნინი,20,Poti,female,group D,some college,standard,none,69,77,77
+ლანა,19,Poti,female,group C,associate's degree,standard,none,65,76,76
+თინათინი,20,Akhaltsikhe,female,group A,high school,standard,none,55,73,73
+მარიამი,19,Rustavi,female,group C,bachelor's degree,free/reduced,none,44,63,62
+თეა,19,Poti,female,group C,some college,standard,none,54,64,65
+ლიზი,15,Batumi,female,group A,some high school,standard,none,48,66,65
+გიგა,18,Senaki,male,group C,some college,free/reduced,none,58,57,54
+სანდრო,16,Telavi,male,group A,some high school,standard,none,71,62,50
+ნიკა,18,Samtredia,male,group E,bachelor's degree,standard,none,68,68,64
+ანა,21,Tbilisi,female,group E,high school,standard,none,74,76,73
+თინათინი,22,Gori,female,group C,bachelor's degree,standard,completed,92,100,99
+ეკატერინე,18,Kutaisi,female,group C,bachelor's degree,standard,completed,56,79,72
+ანდრია,22,Telavi,male,group B,high school,free/reduced,none,30,24,15
+ანდრია,22,Kobuleti,male,group A,some high school,standard,none,53,54,48
+თაკო,22,Kobuleti,female,group D,high school,standard,none,69,77,73
+მართა,15,Senaki,female,group D,some high school,standard,none,65,82,81
+ნინო,16,Batumi,female,group D,master's degree,standard,none,54,60,63
+თამარი,19,Kutaisi,female,group C,high school,standard,none,29,29,30
+ლანა,18,Batumi,female,group E,some college,standard,none,76,78,80
+დემეტრე,21,Telavi,male,group D,high school,free/reduced,none,60,57,51
+საბა,18,Senaki,male,group D,master's degree,free/reduced,completed,84,89,90
+გაბრიელი,19,Samtredia,male,group C,some high school,standard,none,75,72,62
+ლიზი,20,Zugdidi,female,group C,associate's degree,standard,none,85,84,82
+ბარბარე,22,Akhaltsikhe,female,group C,master's degree,free/reduced,none,40,58,54
+თინათინი,20,Ozurgeti,female,group E,some college,standard,none,61,64,62
+ბარბარე,21,Tbilisi,female,group B,associate's degree,standard,none,58,63,65
+ბექა,20,Telavi,male,group D,some college,free/reduced,completed,69,60,63
+ნინი,20,Akhaltsikhe,female,group C,some college,standard,none,58,59,66
+დავით,22,Zugdidi,male,group C,bachelor's degree,standard,completed,94,90,91
+ლანა,19,Gori,female,group C,associate's degree,standard,none,65,77,74
+სოფიო,19,Zugdidi,female,group A,associate's degree,standard,none,82,93,93
+ქეთი,19,Rustavi,female,group C,high school,standard,none,60,68,72
+თამარი,18,Poti,female,group E,bachelor's degree,standard,none,37,45,38
+ლუკა,16,Senaki,male,group D,bachelor's degree,standard,none,88,78,83
+ბექა,18,Tbilisi,male,group D,master's degree,standard,none,95,81,84
+თორნიკე,20,Batumi,male,group C,associate's degree,free/reduced,completed,65,73,68
+თამარი,16,Akhaltsikhe,female,group C,high school,free/reduced,none,35,61,54
+ლევანი,17,Samtredia,male,group B,bachelor's degree,free/reduced,none,62,63,56
+ზურაბი,18,Senaki,male,group C,high school,free/reduced,completed,58,51,52
+ნიკა,18,Borjomi,male,group A,some college,standard,completed,100,96,86
+მართა,22,Batumi,female,group E,bachelor's degree,free/reduced,none,61,58,62
+გიგა,19,Ozurgeti,male,group D,some college,standard,completed,100,97,99
+მათე,19,Marneuli,male,group B,associate's degree,free/reduced,completed,69,70,63
+ზურაბი,16,Zugdidi,male,group D,associate's degree,standard,none,61,48,46
+ზურაბი,18,Kobuleti,male,group D,some college,free/reduced,none,49,57,46
+სალომე,19,Batumi,female,group C,some high school,standard,completed,44,51,55
+ბექა,18,Borjomi,male,group D,some college,standard,none,67,64,70
+ანდრია,20,Marneuli,male,group B,high school,standard,none,79,60,65
+ბარბარე,17,Rustavi,female,group B,bachelor's degree,standard,completed,66,74,81
+მაკა,19,Poti,female,group C,high school,standard,none,75,88,85
+საბა,15,Kutaisi,male,group D,some high school,standard,none,84,84,80
+ნიკა,17,Poti,male,group A,high school,standard,none,71,74,64
+ელენე,19,Kutaisi,female,group B,high school,free/reduced,completed,67,80,81
+თინათინი,15,Senaki,female,group D,some high school,standard,completed,80,92,88
+გაბრიელი,15,Telavi,male,group E,some college,standard,none,86,76,74
+ნინო,19,Kutaisi,female,group D,associate's degree,standard,none,76,74,73
+ანდრია,17,Samtredia,male,group D,high school,standard,none,41,52,51
+თაკო,22,Samtredia,female,group D,associate's degree,free/reduced,completed,74,88,90
+მარიამი,16,Tbilisi,female,group B,some high school,free/reduced,none,72,81,79
+ლანა,15,Kutaisi,female,group E,high school,standard,completed,74,79,80
+დავით,19,Borjomi,male,group B,high school,standard,none,70,65,60
+თამარი,22,Borjomi,female,group B,bachelor's degree,standard,completed,65,81,81
+თამარი,22,Batumi,female,group D,associate's degree,standard,none,59,70,65
+ქეთი,22,Zugdidi,female,group E,high school,free/reduced,none,64,62,68
+თეა,20,Tbilisi,female,group B,high school,standard,none,50,53,55
+მაკა,17,Batumi,female,group D,some college,standard,completed,69,79,81
+გაბრიელი,15,Kutaisi,male,group C,some high school,free/reduced,completed,51,56,53
+ნატა,19,Rustavi,female,group A,high school,standard,completed,68,80,76
+ბარბარე,22,Telavi,female,group D,some college,standard,completed,85,86,98
+სალომე,16,Poti,female,group A,associate's degree,standard,completed,65,70,74
+ლანა,16,Senaki,female,group B,some high school,standard,none,73,79,79
+ნინი,21,Rustavi,female,group B,some college,standard,none,62,67,67
+თორნიკე,22,Marneuli,male,group C,associate's degree,free/reduced,none,77,67,64
+გიგა,16,Poti,male,group D,some high school,standard,none,69,66,61
+ელენე,15,Tbilisi,female,group D,associate's degree,free/reduced,none,43,60,58
+ვახტანგი,17,Tbilisi,male,group D,associate's degree,standard,none,90,87,85
+ანდრია,17,Kutaisi,male,group C,some college,free/reduced,none,74,77,73
+ზურაბი,19,Batumi,male,group C,some high school,standard,none,73,66,63
+ნინო,16,Telavi,female,group D,some college,free/reduced,none,55,71,69
+მარიამი,18,Kobuleti,female,group C,high school,standard,none,65,69,67
+დავით,16,Batumi,male,group D,associate's degree,standard,none,80,63,63
+ქეთი,21,Kutaisi,female,group C,some high school,free/reduced,completed,50,60,60
+ნინო,18,Marneuli,female,group C,some college,free/reduced,completed,63,73,71
+ეკატერინე,21,Tbilisi,female,group B,bachelor's degree,free/reduced,none,77,85,87
+ალექსანდრე,22,Zugdidi,male,group C,some college,standard,none,73,74,61
+სანდრო,22,Telavi,male,group D,associate's degree,standard,completed,81,72,77
+ლიზი,19,Borjomi,female,group C,high school,free/reduced,none,66,76,68
+ბექა,21,Samtredia,male,group D,associate's degree,free/reduced,none,52,57,50
+ლანა,19,Rustavi,female,group C,some college,standard,none,69,78,76
+სალომე,15,Samtredia,female,group C,associate's degree,standard,completed,65,84,84
+ნინი,16,Rustavi,female,group D,high school,standard,completed,69,77,78
+ნინი,18,Rustavi,female,group B,some college,standard,completed,50,64,66
+ნატა,18,Borjomi,female,group E,some college,standard,completed,73,78,76
+ელენე,19,Poti,female,group C,some high school,standard,completed,70,82,76
+გიორგი,16,Zugdidi,male,group D,associate's degree,free/reduced,none,81,75,78
+გურამი,17,Marneuli,male,group D,some college,free/reduced,none,63,61,60
+ნინი,18,Kutaisi,female,group D,high school,standard,none,67,72,74
+მათე,17,Batumi,male,group B,high school,standard,none,60,68,60
+ბექა,16,Marneuli,male,group B,high school,standard,none,62,55,54
+სოფიო,17,Tbilisi,female,group C,some high school,free/reduced,completed,29,40,44
+გაბრიელი,15,Gori,male,group B,some college,standard,completed,62,66,68
+მაკა,21,Zugdidi,female,group E,master's degree,standard,completed,94,99,100
+დემეტრე,22,Marneuli,male,group E,some college,standard,completed,85,75,68
+ზურაბი,22,Poti,male,group D,associate's degree,free/reduced,none,77,78,73
+დავით,19,Zugdidi,male,group A,high school,free/reduced,none,53,58,44
+საბა,15,Borjomi,male,group E,some college,free/reduced,none,93,90,83
+ლიზი,18,Rustavi,female,group C,associate's degree,standard,none,49,53,53
+ლიზი,19,Samtredia,female,group E,associate's degree,free/reduced,none,73,76,78
+მარიამი,19,Tbilisi,female,group C,bachelor's degree,free/reduced,completed,66,74,81
+თაკო,22,Tbilisi,female,group D,associate's degree,standard,none,77,77,73
+ნინი,16,Akhaltsikhe,female,group C,some high school,standard,none,49,63,56
+ლანა,18,Batumi,female,group D,some college,free/reduced,none,79,89,86
+თაკო,19,Batumi,female,group C,associate's degree,standard,completed,75,82,90
+ეკატერინე,18,Senaki,female,group A,bachelor's degree,standard,none,59,72,70
+მარიამი,21,Rustavi,female,group D,associate's degree,standard,completed,57,78,79
+ნიკა,16,Gori,male,group C,high school,free/reduced,none,66,66,59
+ლიზი,18,Rustavi,female,group E,bachelor's degree,standard,completed,79,81,82
+სალომე,17,Kutaisi,female,group B,some high school,standard,none,57,67,72
+ლუკა,19,Akhaltsikhe,male,group A,bachelor's degree,standard,completed,87,84,87
+ნინო,17,Borjomi,female,group D,some college,standard,none,63,64,67
+ეკატერინე,16,Tbilisi,female,group B,some high school,free/reduced,completed,59,63,64
+დემეტრე,15,Borjomi,male,group A,bachelor's degree,free/reduced,none,62,72,65
+ვახტანგი,17,Senaki,male,group D,high school,standard,none,46,34,36
+ნიკა,19,Ozurgeti,male,group C,some college,standard,none,66,59,52
+ვახტანგი,19,Senaki,male,group D,high school,standard,none,89,87,79
+ლიზი,22,Borjomi,female,group D,associate's degree,free/reduced,completed,42,61,58
+დავით,16,Marneuli,male,group C,some college,standard,completed,93,84,90
+მარიამი,22,Samtredia,female,group E,some high school,standard,completed,80,85,85
+ელენე,19,Senaki,female,group D,some college,standard,none,98,100,99
+გაბრიელი,21,Samtredia,male,group D,master's degree,standard,none,81,81,84
+მართა,19,Akhaltsikhe,female,group B,some high school,standard,completed,60,70,74
+სოფიო,22,Gori,female,group B,associate's degree,free/reduced,completed,76,94,87
+ალექსანდრე,22,Senaki,male,group C,associate's degree,standard,completed,73,78,72
+ლიზი,16,Poti,female,group C,associate's degree,standard,completed,96,96,99
+მარიამი,15,Akhaltsikhe,female,group C,high school,standard,none,76,76,74
+სანდრო,21,Zugdidi,male,group E,associate's degree,free/reduced,completed,91,73,80
+მარიამი,20,Zugdidi,female,group C,some college,free/reduced,none,62,72,70
+ნიკა,19,Marneuli,male,group D,some high school,free/reduced,completed,55,59,59
+ნატა,15,Kutaisi,female,group B,some high school,free/reduced,completed,74,90,88
+სანდრო,16,Samtredia,male,group C,high school,standard,none,50,48,42
+ალექსანდრე,18,Poti,male,group B,some college,standard,none,47,43,41
+სანდრო,15,Senaki,male,group E,some college,standard,completed,81,74,71
+ქეთი,19,Tbilisi,female,group E,associate's degree,standard,completed,65,75,77
+ალექსანდრე,15,Ozurgeti,male,group E,some high school,standard,completed,68,51,57
+თინათინი,17,Gori,female,group D,high school,free/reduced,none,73,92,84
+ზურაბი,22,Zugdidi,male,group C,some college,standard,none,53,39,37
+ეკატერინე,22,Zugdidi,female,group B,associate's degree,free/reduced,completed,68,77,80
+დავით,19,Kobuleti,male,group A,some high school,free/reduced,none,55,46,43
+თამარი,17,Samtredia,female,group C,some college,standard,completed,87,89,94
+გურამი,21,Tbilisi,male,group D,some high school,standard,none,55,47,44
+ნატა,22,Borjomi,female,group E,some college,free/reduced,none,53,58,57
+ანდრია,16,Zugdidi,male,group C,master's degree,standard,none,67,57,59
+ილია,22,Akhaltsikhe,male,group C,associate's degree,standard,none,92,79,84
+ნინი,20,Borjomi,female,group B,some college,free/reduced,completed,53,66,73
+თორნიკე,21,Tbilisi,male,group D,associate's degree,standard,none,81,71,73
+ვახტანგი,20,Marneuli,male,group C,high school,free/reduced,none,61,60,55
+გურამი,20,Gori,male,group D,bachelor's degree,standard,none,80,73,72
+თეა,16,Batumi,female,group A,associate's degree,free/reduced,none,37,57,56
+სოფიო,17,Poti,female,group C,high school,standard,none,81,84,82
+მაკა,20,Kobuleti,female,group C,associate's degree,standard,completed,59,73,72
+ლევანი,21,Kutaisi,male,group B,some college,free/reduced,none,55,55,47
+საბა,22,Ozurgeti,male,group D,associate's degree,standard,none,72,79,74
+ზურაბი,19,Zugdidi,male,group D,high school,standard,none,69,75,71
+სანდრო,21,Telavi,male,group C,some college,standard,none,69,64,68
+მართა,15,Samtredia,female,group C,bachelor's degree,free/reduced,none,50,60,59
+თორნიკე,22,Batumi,male,group B,some college,standard,completed,87,84,86
+ვახტანგი,16,Kobuleti,male,group D,some high school,standard,completed,71,69,68
+ლევანი,20,Ozurgeti,male,group E,some college,standard,none,68,72,65
+ალექსანდრე,19,Kobuleti,male,group C,master's degree,free/reduced,completed,79,77,75
+თამარი,20,Akhaltsikhe,female,group C,some high school,standard,completed,77,90,85
+გიორგი,16,Rustavi,male,group C,associate's degree,free/reduced,none,58,55,53
+ანასტასია,21,Poti,female,group E,associate's degree,standard,none,84,95,92
+მათე,15,Marneuli,male,group D,some college,standard,none,55,58,52
+სანდრო,22,Marneuli,male,group E,bachelor's degree,free/reduced,completed,70,68,72
+მაკა,21,Batumi,female,group D,some college,free/reduced,completed,52,59,65
+ლუკა,15,Rustavi,male,group B,some college,standard,completed,69,77,77
+ქეთი,18,Rustavi,female,group C,high school,free/reduced,none,53,72,64
+ბარბარე,20,Kobuleti,female,group D,some high school,standard,none,48,58,54
+სანდრო,22,Zugdidi,male,group D,some high school,standard,completed,78,81,86
+ნინი,22,Poti,female,group B,high school,standard,none,62,62,63
+ბექა,15,Borjomi,male,group D,some college,standard,none,60,63,59
+მაკა,18,Telavi,female,group B,high school,standard,none,74,72,72
+სალომე,19,Gori,female,group C,high school,standard,completed,58,75,77
+ანდრია,17,Marneuli,male,group B,high school,standard,completed,76,62,60
+სალომე,19,Senaki,female,group D,some high school,standard,none,68,71,75
+ანდრია,22,Akhaltsikhe,male,group A,some college,free/reduced,none,58,60,57
+ალექსანდრე,22,Akhaltsikhe,male,group B,high school,standard,none,52,48,49
+ილია,16,Kutaisi,male,group D,bachelor's degree,standard,none,75,73,74
+თამარი,15,Poti,female,group B,some high school,free/reduced,completed,52,67,72
+ნინო,18,Tbilisi,female,group C,bachelor's degree,free/reduced,none,62,78,79
+გურამი,17,Gori,male,group B,some college,standard,none,66,65,60
+სალომე,19,Kobuleti,female,group B,some high school,free/reduced,none,49,58,55
+ნინო,15,Tbilisi,female,group B,high school,standard,none,66,72,70
+თამარი,21,Borjomi,female,group C,some college,free/reduced,none,35,44,43
+თამარი,16,Senaki,female,group A,some college,standard,completed,72,79,82
+გიგა,18,Senaki,male,group E,associate's degree,standard,completed,94,85,82
+ანა,16,Marneuli,female,group D,associate's degree,free/reduced,none,46,56,57
+ნინი,22,Marneuli,female,group B,master's degree,standard,none,77,90,84
+მარიამი,16,Kutaisi,female,group B,high school,free/reduced,completed,76,85,82
+ლანა,17,Borjomi,female,group C,associate's degree,standard,completed,52,59,62
+ირაკლი,22,Rustavi,male,group C,bachelor's degree,standard,completed,91,81,79
+სალომე,19,Zugdidi,female,group B,some high school,standard,completed,32,51,44
+თამარი,19,Kutaisi,female,group E,some high school,free/reduced,none,72,79,77
+თამარი,21,Batumi,female,group B,some college,standard,none,19,38,32
+გურამი,22,Kutaisi,male,group C,associate's degree,free/reduced,none,68,65,61
+თინათინი,22,Kobuleti,female,group C,master's degree,free/reduced,none,52,65,61
+ელენე,18,Ozurgeti,female,group B,high school,standard,none,48,62,60
+ნინო,22,Batumi,female,group D,some college,free/reduced,none,60,66,70
+ილია,17,Gori,male,group D,high school,free/reduced,none,66,74,69
+ვახტანგი,21,Batumi,male,group E,some high school,standard,completed,89,84,77
+ქეთი,18,Senaki,female,group B,high school,standard,none,42,52,51
+ბარბარე,17,Senaki,female,group E,associate's degree,free/reduced,completed,57,68,73
+გიგა,16,Batumi,male,group D,high school,standard,none,70,70,70
+მარიამი,19,Zugdidi,female,group E,associate's degree,free/reduced,none,70,84,81
+ნიკა,21,Tbilisi,male,group E,some college,standard,none,69,60,54
+ლანა,20,Senaki,female,group C,associate's degree,standard,none,52,55,57
+ალექსანდრე,19,Gori,male,group C,some high school,standard,completed,67,73,68
+ლუკა,15,Zugdidi,male,group C,some high school,standard,completed,76,80,73
+ნინი,19,Kutaisi,female,group E,associate's degree,standard,none,87,94,95
+თაკო,19,Gori,female,group B,some college,standard,none,82,85,87
+ნინი,22,Poti,female,group C,some college,standard,none,73,76,78
+ალექსანდრე,17,Batumi,male,group A,some college,free/reduced,none,75,81,74
+ნინი,22,Ozurgeti,female,group D,some college,free/reduced,none,64,74,75
+ანასტასია,22,Gori,female,group E,high school,free/reduced,none,41,45,40
+საბა,20,Akhaltsikhe,male,group C,high school,standard,none,90,75,69
+ანდრია,20,Borjomi,male,group B,bachelor's degree,standard,none,59,54,51
+ბექა,21,Akhaltsikhe,male,group A,some high school,standard,none,51,31,36
+თორნიკე,22,Samtredia,male,group A,high school,free/reduced,none,45,47,49
+მარიამი,20,Batumi,female,group C,master's degree,standard,completed,54,64,67
+ირაკლი,18,Marneuli,male,group E,some high school,standard,completed,87,84,76
+მართა,18,Akhaltsikhe,female,group C,high school,standard,none,72,80,83
+ზურაბი,21,Batumi,male,group B,some high school,standard,completed,94,86,87
+მართა,18,Senaki,female,group A,bachelor's degree,standard,none,45,59,64
+გაბრიელი,21,Zugdidi,male,group D,bachelor's degree,free/reduced,completed,61,70,76
+სალომე,15,Gori,female,group B,high school,free/reduced,none,60,72,68
+თამარი,20,Borjomi,female,group C,some high school,standard,none,77,91,88
+თამარი,22,Borjomi,female,group A,some high school,standard,completed,85,90,92
+თეა,21,Marneuli,female,group D,bachelor's degree,free/reduced,none,78,90,93
+გიგა,21,Samtredia,male,group E,some college,free/reduced,completed,49,52,51
+მართა,17,Borjomi,female,group B,high school,free/reduced,none,71,87,82
+სოფიო,22,Marneuli,female,group C,some high school,free/reduced,none,48,58,52
+ლევანი,15,Gori,male,group C,high school,standard,none,62,67,58
+ნინი,17,Telavi,female,group C,associate's degree,free/reduced,completed,56,68,70
+ნატა,20,Rustavi,female,group C,some high school,standard,none,65,69,76
+ანა,16,Tbilisi,female,group D,some high school,free/reduced,completed,69,86,81
+ანდრია,22,Batumi,male,group B,some high school,standard,none,68,54,53
+ნინო,16,Samtredia,female,group A,some college,free/reduced,none,61,60,57
+თაკო,22,Batumi,female,group C,bachelor's degree,free/reduced,completed,74,86,89
+ნიკა,15,Ozurgeti,male,group A,bachelor's degree,standard,none,64,60,58
+ბარბარე,17,Batumi,female,group B,high school,standard,completed,77,82,89
+გურამი,21,Senaki,male,group B,some college,standard,none,58,50,45
+ანა,17,Borjomi,female,group C,high school,standard,completed,60,64,74
+გიორგი,16,Telavi,male,group E,high school,standard,none,73,64,57
+სალომე,22,Samtredia,female,group A,high school,standard,completed,75,82,79
+ლუკა,19,Poti,male,group B,associate's degree,free/reduced,completed,58,57,53
+ლიზი,20,Samtredia,female,group C,associate's degree,standard,none,66,77,73
+სალომე,21,Senaki,female,group D,high school,free/reduced,none,39,52,46
+ანდრია,16,Senaki,male,group C,some high school,standard,none,64,58,51
+თეა,20,Senaki,female,group B,high school,free/reduced,completed,23,44,36
+ლევანი,21,Zugdidi,male,group B,some college,free/reduced,completed,74,77,76
+მარიამი,20,Marneuli,female,group D,some high school,free/reduced,completed,40,65,64
+ვახტანგი,22,Kutaisi,male,group E,master's degree,standard,none,90,85,84
+დავით,15,Samtredia,male,group C,master's degree,standard,completed,91,85,85
+გიორგი,16,Senaki,male,group D,high school,standard,none,64,54,50
+თინათინი,18,Kutaisi,female,group C,high school,standard,none,59,72,68
+სანდრო,19,Poti,male,group D,associate's degree,standard,none,80,75,69
+სანდრო,18,Tbilisi,male,group C,master's degree,standard,none,71,67,67
+ქეთი,16,Poti,female,group A,high school,standard,none,61,68,63
+ანა,21,Rustavi,female,group E,some college,standard,none,87,85,93
+ალექსანდრე,16,Rustavi,male,group E,some high school,standard,none,82,67,61
+გიორგი,16,Senaki,male,group C,some high school,standard,none,62,64,55
+ეკატერინე,22,Tbilisi,female,group B,bachelor's degree,standard,none,97,97,96
+გაბრიელი,17,Borjomi,male,group B,some college,free/reduced,none,75,68,65
+ნატა,19,Poti,female,group C,bachelor's degree,standard,none,65,79,81
+სანდრო,15,Kutaisi,male,group B,high school,standard,completed,52,49,46
+მათე,15,Borjomi,male,group C,associate's degree,free/reduced,none,87,73,72
+ნინი,20,Samtredia,female,group C,associate's degree,standard,none,53,62,53
+თამარი,15,Batumi,female,group E,master's degree,free/reduced,none,81,86,87
+თორნიკე,19,Kutaisi,male,group D,bachelor's degree,free/reduced,completed,39,42,38
+თაკო,20,Akhaltsikhe,female,group C,some college,standard,completed,71,71,80
+ირაკლი,20,Gori,male,group C,associate's degree,standard,none,97,93,91
+გიგა,21,Poti,male,group D,some college,standard,completed,82,82,88
+მათე,17,Kutaisi,male,group C,high school,free/reduced,none,59,53,52
+ანდრია,18,Borjomi,male,group B,associate's degree,standard,none,61,42,41
+გაბრიელი,21,Senaki,male,group E,associate's degree,free/reduced,completed,78,74,72
+ზურაბი,17,Poti,male,group C,associate's degree,free/reduced,none,49,51,51
+ანდრია,17,Samtredia,male,group B,high school,standard,none,59,58,47
+ანა,17,Gori,female,group C,some college,standard,completed,70,72,76
+მათე,16,Batumi,male,group B,associate's degree,standard,completed,82,84,78
+საბა,21,Samtredia,male,group E,associate's degree,free/reduced,none,90,90,82
+ელენე,18,Tbilisi,female,group C,bachelor's degree,free/reduced,none,43,62,61
+სანდრო,22,Batumi,male,group C,some college,free/reduced,none,80,64,66
+სანდრო,17,Borjomi,male,group D,some college,standard,none,81,82,84
+ბექა,18,Ozurgeti,male,group C,some high school,standard,none,57,61,54
+სალომე,22,Poti,female,group D,some high school,standard,none,59,72,80
+ნინო,19,Gori,female,group D,associate's degree,standard,none,64,76,74
+გაბრიელი,22,Ozurgeti,male,group C,bachelor's degree,standard,completed,63,64,66
+ეკატერინე,19,Tbilisi,female,group E,bachelor's degree,standard,completed,71,70,70
+ბარბარე,15,Marneuli,female,group B,high school,free/reduced,none,64,73,71
+თორნიკე,22,Marneuli,male,group D,bachelor's degree,free/reduced,none,55,46,44
+თამარი,19,Akhaltsikhe,female,group E,associate's degree,standard,none,51,51,54
+ნინი,17,Kobuleti,female,group C,associate's degree,standard,completed,62,76,80
+ანა,16,Rustavi,female,group E,associate's degree,standard,completed,93,100,95
+გურამი,22,Senaki,male,group C,high school,free/reduced,none,54,72,59
+თეა,20,Gori,female,group D,some college,free/reduced,none,69,65,74
+დემეტრე,19,Gori,male,group D,high school,free/reduced,none,44,51,48
+ნინი,21,Ozurgeti,female,group E,some college,standard,completed,86,85,91
+ანასტასია,19,Akhaltsikhe,female,group E,associate's degree,standard,none,85,92,85
+ქეთი,22,Borjomi,female,group A,master's degree,free/reduced,none,50,67,73
+სანდრო,19,Marneuli,male,group D,some high school,standard,completed,88,74,75
+ლანა,18,Zugdidi,female,group E,associate's degree,standard,none,59,62,69
+ანასტასია,21,Tbilisi,female,group E,some high school,free/reduced,none,32,34,38
+ანდრია,22,Marneuli,male,group B,high school,free/reduced,none,36,29,27
+ეკატერინე,16,Kutaisi,female,group B,some high school,free/reduced,completed,63,78,79
+ვახტანგი,18,Gori,male,group D,associate's degree,standard,completed,67,54,63
+მარიამი,21,Gori,female,group D,some high school,standard,completed,65,78,82
+გიგა,20,Senaki,male,group D,master's degree,standard,none,85,84,89
+ანა,19,Rustavi,female,group C,master's degree,standard,none,73,78,74
+ქეთი,19,Poti,female,group A,high school,free/reduced,completed,34,48,41
+ლანა,15,Rustavi,female,group D,bachelor's degree,free/reduced,completed,93,100,100
+სოფიო,21,Telavi,female,group D,some high school,free/reduced,none,67,84,84
+გაბრიელი,19,Tbilisi,male,group D,some college,standard,none,88,77,77
+ზურაბი,15,Poti,male,group B,high school,standard,none,57,48,51
+ეკატერინე,15,Batumi,female,group D,some college,standard,completed,79,84,91
+ნინო,22,Samtredia,female,group C,bachelor's degree,free/reduced,none,67,75,72
+ზურაბი,19,Borjomi,male,group E,bachelor's degree,standard,completed,70,64,70
+სანდრო,18,Borjomi,male,group D,bachelor's degree,free/reduced,none,50,42,48
+ანა,20,Kutaisi,female,group A,some college,standard,none,69,84,82
+სოფიო,18,Kutaisi,female,group C,bachelor's degree,standard,completed,52,61,66
+მართა,18,Marneuli,female,group C,bachelor's degree,free/reduced,completed,47,62,66
+მართა,19,Tbilisi,female,group B,associate's degree,free/reduced,none,46,61,55
+მართა,17,Akhaltsikhe,female,group E,some college,standard,none,68,70,66
+ალექსანდრე,16,Rustavi,male,group E,bachelor's degree,standard,completed,100,100,100
+მაკა,15,Senaki,female,group C,high school,standard,none,44,61,52
+ბარბარე,19,Samtredia,female,group C,associate's degree,standard,completed,57,77,80
+თორნიკე,22,Batumi,male,group B,some college,standard,completed,91,96,91
+ალექსანდრე,15,Telavi,male,group D,high school,free/reduced,none,69,70,67
+მართა,20,Ozurgeti,female,group C,high school,free/reduced,none,35,53,46
+ანდრია,17,Rustavi,male,group D,high school,standard,none,72,66,66
+ქეთი,16,Poti,female,group B,associate's degree,free/reduced,none,54,65,65
+დავით,19,Ozurgeti,male,group D,high school,free/reduced,none,74,70,69
+საბა,20,Kobuleti,male,group E,some high school,standard,completed,74,64,60
+გიგა,21,Samtredia,male,group E,associate's degree,free/reduced,none,64,56,52
+მარიამი,17,Samtredia,female,group D,high school,free/reduced,completed,65,61,71
+ვახტანგი,18,Poti,male,group E,associate's degree,free/reduced,completed,46,43,44
+მართა,17,Kobuleti,female,group C,some high school,free/reduced,none,48,56,51
+ილია,20,Akhaltsikhe,male,group C,some college,free/reduced,completed,67,74,70
+ვახტანგი,19,Zugdidi,male,group D,some college,free/reduced,none,62,57,62
+გიგა,17,Batumi,male,group D,associate's degree,free/reduced,completed,61,71,73
+ვახტანგი,19,Samtredia,male,group C,bachelor's degree,free/reduced,completed,70,75,74
+სანდრო,22,Samtredia,male,group C,associate's degree,standard,completed,98,87,90
+ალექსანდრე,19,Rustavi,male,group D,some college,free/reduced,none,70,63,58
+მათე,20,Batumi,male,group A,associate's degree,standard,none,67,57,53
+ეკატერინე,16,Telavi,female,group E,high school,free/reduced,none,57,58,57
+გურამი,22,Tbilisi,male,group D,some college,standard,completed,85,81,85
+გიორგი,16,Akhaltsikhe,male,group D,some high school,standard,completed,77,68,69
+გურამი,17,Senaki,male,group C,master's degree,free/reduced,completed,72,66,72
+თინათინი,18,Gori,female,group D,master's degree,standard,none,78,91,96
+ბექა,21,Kobuleti,male,group C,high school,standard,none,81,66,64
+ვახტანგი,20,Tbilisi,male,group A,some high school,free/reduced,completed,61,62,61
+თაკო,16,Rustavi,female,group B,high school,standard,none,58,68,61
+მართა,21,Marneuli,female,group C,associate's degree,standard,none,54,61,58
+ლუკა,15,Tbilisi,male,group B,high school,standard,none,82,82,80
+თინათინი,19,Kutaisi,female,group D,some college,free/reduced,none,49,58,60
+მათე,16,Samtredia,male,group B,some high school,free/reduced,completed,49,50,52
+თეა,22,Marneuli,female,group E,high school,free/reduced,completed,57,75,73
+ალექსანდრე,20,Akhaltsikhe,male,group E,high school,standard,none,94,73,71
+თეა,19,Batumi,female,group D,some college,standard,completed,75,77,83
+ლიზი,21,Kobuleti,female,group E,some high school,free/reduced,none,74,74,72
+გიგა,20,Tbilisi,male,group C,high school,standard,completed,58,52,54
+სოფიო,16,Samtredia,female,group C,some college,standard,none,62,69,69
+გაბრიელი,18,Poti,male,group E,associate's degree,standard,none,72,57,62
+ანდრია,22,Borjomi,male,group C,some college,standard,none,84,87,81
+ლიზი,15,Kobuleti,female,group D,master's degree,standard,none,92,100,100
+თეა,20,Senaki,female,group D,high school,standard,none,45,63,59
+დავით,18,Telavi,male,group C,high school,standard,none,75,81,71
+თამარი,16,Ozurgeti,female,group A,some college,standard,none,56,58,64
+ნატა,22,Poti,female,group D,some high school,free/reduced,none,48,54,53
+მარიამი,19,Zugdidi,female,group E,associate's degree,standard,none,100,100,100
+ანასტასია,21,Marneuli,female,group C,some high school,free/reduced,completed,65,76,75
+ზურაბი,16,Kutaisi,male,group D,some college,standard,none,72,57,58
+ნინი,17,Marneuli,female,group D,some college,standard,none,62,70,72
+ანდრია,15,Marneuli,male,group A,some high school,standard,completed,66,68,64
+გაბრიელი,15,Poti,male,group C,some college,standard,none,63,63,60
+თაკო,19,Poti,female,group E,associate's degree,standard,none,68,76,67
+ბარბარე,22,Marneuli,female,group B,bachelor's degree,standard,none,75,84,80
+მაკა,16,Marneuli,female,group D,bachelor's degree,standard,none,89,100,100
+ირაკლი,16,Batumi,male,group C,some high school,standard,completed,78,72,69
+მარიამი,18,Batumi,female,group A,high school,free/reduced,completed,53,50,60
+ბარბარე,17,Tbilisi,female,group D,some college,free/reduced,none,49,65,61
+ეკატერინე,21,Rustavi,female,group A,some college,standard,none,54,63,67
+ანასტასია,22,Kutaisi,female,group C,some college,standard,completed,64,82,77
+გიორგი,20,Marneuli,male,group B,some college,free/reduced,completed,60,62,60
+დემეტრე,21,Borjomi,male,group C,associate's degree,standard,none,62,65,58
+ლევანი,17,Marneuli,male,group D,high school,standard,completed,55,41,48
+ანასტასია,21,Kutaisi,female,group C,associate's degree,standard,none,91,95,94
+მაკა,16,Borjomi,female,group B,high school,free/reduced,none,8,24,23
+მათე,22,Kobuleti,male,group D,some high school,standard,none,81,78,78
+ნიკა,21,Marneuli,male,group B,some high school,standard,completed,79,85,86
+ბარბარე,19,Ozurgeti,female,group A,some college,standard,completed,78,87,91
+ნინო,15,Gori,female,group C,some high school,standard,none,74,75,82
+ანდრია,20,Zugdidi,male,group A,high school,standard,none,57,51,54
+ანა,18,Akhaltsikhe,female,group C,associate's degree,standard,none,40,59,51
+ალექსანდრე,22,Poti,male,group E,some high school,standard,completed,81,75,76
+სოფიო,22,Kobuleti,female,group A,some high school,free/reduced,none,44,45,45
+ლიზი,18,Gori,female,group D,some college,free/reduced,completed,67,86,83
+სანდრო,20,Gori,male,group E,high school,free/reduced,completed,86,81,75
+ანა,16,Poti,female,group B,some high school,standard,completed,65,82,78
+ბარბარე,20,Samtredia,female,group D,associate's degree,free/reduced,none,55,76,76
+ნატა,20,Kutaisi,female,group D,bachelor's degree,free/reduced,none,62,72,74
+ანდრია,15,Akhaltsikhe,male,group A,high school,standard,none,63,63,62
+ანა,21,Akhaltsikhe,female,group E,master's degree,standard,completed,88,99,95
+სანდრო,19,Samtredia,male,group C,high school,free/reduced,none,62,55,55
+თაკო,18,Marneuli,female,group C,high school,free/reduced,completed,59,71,65
+მართა,16,Senaki,female,group D,some college,standard,completed,68,78,77
+თაკო,22,Akhaltsikhe,female,group D,some college,free/reduced,none,77,86,86
